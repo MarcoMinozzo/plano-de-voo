@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from math import asin, atan2, cos, degrees, radians, sin, sqrt
 
 from servidor.modelos import Aeronave

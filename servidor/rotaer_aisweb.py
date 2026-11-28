@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 import math
 import os
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait

@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 """A mutação do módulo puro precisa ser morta pelos testes."""
 
 import json

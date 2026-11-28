@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from datetime import datetime, time, timedelta, timezone
 from math import isfinite
 

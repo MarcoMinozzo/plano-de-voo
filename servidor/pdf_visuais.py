@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 """Foto, infográfico e mapa desenhados para o PDF do plano."""
 
 import math

@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from servidor.modelos import Aeronave, Sessao
 from servidor.proveniencia import procedencia_aeronave, selecionar_fonte_aplicavel
 from tests.conftest_rota import semear_perfis_sinteticos_teste

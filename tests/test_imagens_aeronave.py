@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from servidor.imagens_aeronave import imagem_da_aeronave
 
 MODELOS = {

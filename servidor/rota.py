@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 import heapq
 from collections import defaultdict
 from math import floor

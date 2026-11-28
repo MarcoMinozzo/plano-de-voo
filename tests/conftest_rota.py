@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from datetime import datetime, timezone
 
 from servidor.catalogo import carregar_rab, carregar_rotaer

@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 import logging
 import sys
 from xml.etree import ElementTree

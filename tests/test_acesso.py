@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from datetime import datetime, timedelta, timezone
 
 from servidor.auth import MENSAGEM_NOME_EXIBICAO, MENSAGEM_RECUSA

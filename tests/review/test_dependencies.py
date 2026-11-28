@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 """A estrutura de dependências não tem ciclo."""
 
 import ast

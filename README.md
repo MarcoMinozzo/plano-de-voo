@@ -92,3 +92,7 @@ O relatório reúne a foto ilustrativa da aeronave, o infográfico da saída, da
 Abaixo disso o relatório segue com os dados do plano, uma ficha por trecho, METAR, TAF, vento e o mapa da rota. **Imprimir voo** gera o PDF com a mesma viagem. O arquivo recebe o nome da sigla de saída, da sigla de chegada e da data da partida, por exemplo `SBAE-SDH2-27-11-2026.pdf`.
 
 ![Relatório de voo, com foto, infográfico e tabela da rota completa](documentacao/telas/relatorio.jpg)
+
+## Licença
+
+O código deste repositório está licenciado sob a [MIT](LICENSE).

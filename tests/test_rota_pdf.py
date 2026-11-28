@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 import re
 
 from reportlab.platypus import PageBreak, Table

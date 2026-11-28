@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from dataclasses import dataclass
 import os
 from typing import Mapping

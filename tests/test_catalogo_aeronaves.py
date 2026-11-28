@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from servidor.catalogo import carregar_rab, selecionar_fonte_aplicavel
 from servidor.modelos import Aeronave, FonteTecnicaAeronave, Sessao
 from servidor.catalogo import selecionar_fonte_aplicavel

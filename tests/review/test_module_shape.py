@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 """Tamanho dos módulos e complexidade ciclomática."""
 
 import os

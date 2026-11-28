@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from datetime import timedelta
 
 from werkzeug.security import check_password_hash, generate_password_hash

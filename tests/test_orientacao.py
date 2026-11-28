@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from pathlib import Path
 
 from tests.conftest import cadastrar, plano_valido

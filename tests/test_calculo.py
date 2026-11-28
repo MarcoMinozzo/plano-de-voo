@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from types import SimpleNamespace
 
 from servidor.calculo import calcular

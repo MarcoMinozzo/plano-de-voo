@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from contextlib import nullcontext
 from pathlib import Path
 from types import SimpleNamespace

@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from servidor import carregar_env
 from servidor.modelos import Aerodromo, Aeronave, Sessao, configurar
 

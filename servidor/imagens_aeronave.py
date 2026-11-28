@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 """Fotos ilustrativas dos modelos, com licença livre e crédito visível.
 
 As imagens vêm do Wikimedia Commons. Não são fotos do site do fabricante

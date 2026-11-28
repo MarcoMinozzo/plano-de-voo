@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from math import isfinite
 
 PORTE_PEQUENO_KG = 5670

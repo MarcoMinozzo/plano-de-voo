@@ -1,3 +1,5 @@
+# Copyright 2026 Marco Minozzo, licenciado sob a MIT.
+
 from tests.conftest import JSON, cadastrar, plano_valido
 
 
